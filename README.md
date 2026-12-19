@@ -156,14 +156,14 @@ Recent public pull requests, commits, reviews, issues, and releases — refreshe
 
 <table>
 <tbody>
+<tr><td align="center" width="38"><strong>✎</strong></td><td><a href="https://github.com/google-gemini/gemini-cli/issues/30867"><strong>Commented on issue #30867</strong></a><br/><sub><a href="https://github.com/google-gemini/gemini-cli">google-gemini/gemini-cli</a> · 19 Dec 2026 · 01:06 AM IST</sub></td></tr>
+<tr><td align="center" width="38"><strong>✎</strong></td><td><a href="https://github.com/cvxpy/cvxpy/issues/3022"><strong>Commented on issue #3022</strong></a><br/><sub><a href="https://github.com/cvxpy/cvxpy">cvxpy/cvxpy</a> · 19 Dec 2026 · 01:05 AM IST</sub></td></tr>
+<tr><td align="center" width="38"><strong>✎</strong></td><td><a href="https://github.com/google-gemini/gemini-cli/issues/30866"><strong>Commented on issue #30866</strong></a><br/><sub><a href="https://github.com/google-gemini/gemini-cli">google-gemini/gemini-cli</a> · 19 Dec 2026 · 01:00 AM IST</sub></td></tr>
+<tr><td align="center" width="38"><strong>✎</strong></td><td><a href="https://github.com/google-gemini/gemini-cli/issues/30808"><strong>Commented on issue #30808</strong></a><br/><sub><a href="https://github.com/google-gemini/gemini-cli">google-gemini/gemini-cli</a> · 19 Dec 2026 · 12:59 AM IST</sub></td></tr>
 <tr><td align="center" width="38"><strong>+</strong></td><td><a href="https://github.com/sayaklearner-prog/cvxpy"><strong>Created branch typecheck-pyright-general-type-issues</strong></a><br/><sub><a href="https://github.com/sayaklearner-prog/cvxpy">sayaklearner-prog/cvxpy</a> · 16 Dec 2026 · 09:23 PM IST</sub></td></tr>
 <tr><td align="center" width="38"><strong>✎</strong></td><td><a href="https://github.com/google-gemini/gemini-cli/pull/30866"><strong>Commented on pull request #30866</strong></a><br/><sub><a href="https://github.com/google-gemini/gemini-cli">google-gemini/gemini-cli</a> · 16 Dec 2026 · 08:52 PM IST</sub></td></tr>
 <tr><td align="center" width="38"><strong>+</strong></td><td><a href="https://github.com/sayaklearner-prog/cvxpy"><strong>Created branch feat-pdlp-qp-support-2868</strong></a><br/><sub><a href="https://github.com/sayaklearner-prog/cvxpy">sayaklearner-prog/cvxpy</a> · 16 Dec 2026 · 08:46 PM IST</sub></td></tr>
 <tr><td align="center" width="38"><strong>✎</strong></td><td><a href="https://github.com/cvxpy/cvxpy/issues/2107"><strong>Commented on issue #2107</strong></a><br/><sub><a href="https://github.com/cvxpy/cvxpy">cvxpy/cvxpy</a> · 16 Dec 2026 · 09:25 PM IST</sub></td></tr>
-<tr><td align="center" width="38"><strong>↗</strong></td><td><a href="https://github.com/cvxpy/cvxpy/pull/3784"><strong>Opened pull request #3784</strong></a><br/><sub><a href="https://github.com/cvxpy/cvxpy">cvxpy/cvxpy</a> · 16 Dec 2026 · 09:25 PM IST</sub></td></tr>
-<tr><td align="center" width="38"><strong>✎</strong></td><td><a href="https://github.com/google-gemini/gemini-cli/issues/28970"><strong>Commented on issue #28970</strong></a><br/><sub><a href="https://github.com/google-gemini/gemini-cli">google-gemini/gemini-cli</a> · 16 Dec 2026 · 09:17 PM IST</sub></td></tr>
-<tr><td align="center" width="38"><strong>✎</strong></td><td><a href="https://github.com/google-gemini/gemini-cli/issues/30867"><strong>Commented on issue #30867</strong></a><br/><sub><a href="https://github.com/google-gemini/gemini-cli">google-gemini/gemini-cli</a> · 16 Dec 2026 · 09:16 PM IST</sub></td></tr>
-<tr><td align="center" width="38"><strong>↗</strong></td><td><a href="https://github.com/google-gemini/gemini-cli/pull/30867"><strong>Opened pull request #30867</strong></a><br/><sub><a href="https://github.com/google-gemini/gemini-cli">google-gemini/gemini-cli</a> · 16 Dec 2026 · 09:09 PM IST</sub></td></tr>
 </tbody>
 </table>
 </details>
