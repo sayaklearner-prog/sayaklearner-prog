@@ -5,37 +5,37 @@
 <text x="32" y="52" fill="#f1f5f9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="28" font-weight="750">OPEN SOURCE ACTIVITY</text>
 <text x="32" y="83" fill="#9aa8b8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15" font-weight="400">Your public engineering activity at a glance · Recent GitHub events</text>
 <text x="1400" y="52" fill="#9aa8b8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="650">UPDATED</text>
-<text x="1400" y="78" text-anchor="end" fill="#f1f5f9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14">23 Dec 2026 · 11:52 AM IST</text>
+<text x="1400" y="78" text-anchor="end" fill="#f1f5f9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14">24 Dec 2026 · 12:01 PM IST</text>
 <rect x="24" y="112" width="208" height="142" rx="16" fill="#151d29" stroke="#263142"/>
 <rect x="24" y="112" width="4" height="142" rx="2" fill="#63a8ff"/>
 <text x="44" y="148" fill="#9aa8b8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="650">PUBLIC EVENTS</text>
-<text x="44" y="202" fill="#f1f5f9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="38" font-weight="750">196</text>
+<text x="44" y="202" fill="#f1f5f9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="38" font-weight="750">169</text>
 <text x="44" y="229" fill="#9aa8b8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="400">Recent public GitHub events</text>
 <rect x="246" y="112" width="208" height="142" rx="16" fill="#151d29" stroke="#263142"/>
 <rect x="246" y="112" width="4" height="142" rx="2" fill="#9885ff"/>
 <text x="266" y="148" fill="#9aa8b8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="650">PULL REQUESTS</text>
-<text x="266" y="202" fill="#f1f5f9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="38" font-weight="750">47</text>
+<text x="266" y="202" fill="#f1f5f9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="38" font-weight="750">36</text>
 <text x="266" y="229" fill="#9aa8b8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="400">Unique PRs in event window</text>
 <rect x="468" y="112" width="208" height="142" rx="16" fill="#151d29" stroke="#263142"/>
 <rect x="468" y="112" width="4" height="142" rx="2" fill="#2ac49a"/>
 <text x="488" y="148" fill="#9aa8b8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="650">CODE PUSHES</text>
-<text x="488" y="202" fill="#f1f5f9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="38" font-weight="750">49</text>
+<text x="488" y="202" fill="#f1f5f9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="38" font-weight="750">48</text>
 <text x="488" y="229" fill="#9aa8b8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="400">Visible push events</text>
 <rect x="690" y="112" width="208" height="142" rx="16" fill="#151d29" stroke="#263142"/>
 <rect x="690" y="112" width="4" height="142" rx="2" fill="#ee9867"/>
 <text x="710" y="148" fill="#9aa8b8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="650">CODE REVIEWS</text>
-<text x="710" y="202" fill="#f1f5f9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="38" font-weight="750">45</text>
+<text x="710" y="202" fill="#f1f5f9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="38" font-weight="750">34</text>
 <text x="710" y="229" fill="#9aa8b8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="400">Reviews and code comments</text>
 <rect x="924" y="112" width="492" height="310" rx="18" fill="#111722" stroke="#263142"/>
 <text x="946" y="150" fill="#f1f5f9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="17" font-weight="700">PULL REQUEST STATUS</text>
 <text x="946" y="176" fill="#9aa8b8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="400">Breakdown of unique PRs in the recent event window</text>
 <circle cx="1084" cy="286" r="76" fill="none" stroke="#293444" stroke-width="22"/>
-<circle cx="1084" cy="286" r="76" fill="none" stroke="#e7bd69" stroke-width="22" stroke-dasharray="467.36 10.16" stroke-dashoffset="-0.00" transform="rotate(-90 1084 286)"/>
-<circle cx="1084" cy="286" r="76" fill="none" stroke="#f17878" stroke-width="22" stroke-dasharray="10.16 467.36" stroke-dashoffset="-467.36" transform="rotate(-90 1084 286)"/>
-<text x="1084" y="284" text-anchor="middle" fill="#f1f5f9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="31" font-weight="750">47</text>
+<circle cx="1084" cy="286" r="76" fill="none" stroke="#e7bd69" stroke-width="22" stroke-dasharray="464.26 13.26" stroke-dashoffset="-0.00" transform="rotate(-90 1084 286)"/>
+<circle cx="1084" cy="286" r="76" fill="none" stroke="#f17878" stroke-width="22" stroke-dasharray="13.26 464.26" stroke-dashoffset="-464.26" transform="rotate(-90 1084 286)"/>
+<text x="1084" y="284" text-anchor="middle" fill="#f1f5f9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="31" font-weight="750">36</text>
 <text x="1084" y="308" text-anchor="middle" fill="#9aa8b8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11">TOTAL PRs</text>
 <circle cx="1190" cy="217" r="6" fill="#e7bd69"/>
-<text x="1207" y="221" fill="#f1f5f9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="600">OPEN  46</text>
+<text x="1207" y="221" fill="#f1f5f9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="600">OPEN  35</text>
 <circle cx="1190" cy="266" r="6" fill="#2ac49a"/>
 <text x="1207" y="270" fill="#f1f5f9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="600">MERGED  0</text>
 <circle cx="1190" cy="315" r="6" fill="#f17878"/>
@@ -44,60 +44,60 @@
 <text x="48" y="320" fill="#f1f5f9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="17" font-weight="700">RECENT OPEN SOURCE ACTIVITY</text>
 <text x="48" y="345" fill="#9aa8b8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="400">Latest public pull requests, commits, issues, reviews and releases</text>
 <rect x="38" y="372" width="852" height="58" rx="10" fill="#151d29"/>
-<circle cx="67" cy="401" r="16" fill="#ee9867" fill-opacity="0.16"/>
-<text x="67" y="406" text-anchor="middle" fill="#ee9867" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="17" font-weight="700">✎</text>
-<text x="96" y="398" fill="#f1f5f9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14" font-weight="650">Commented on issue #30867</text>
-<text x="96" y="418" fill="#9aa8b8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="400">google-gemini/gemini-cli</text>
-<text x="880" y="407" text-anchor="end" fill="#9aa8b8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11">19 Dec 2026 · 01:06 AM IST</text>
+<circle cx="67" cy="401" r="16" fill="#2ac49a" fill-opacity="0.16"/>
+<text x="67" y="406" text-anchor="middle" fill="#2ac49a" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="17" font-weight="700">↗</text>
+<text x="96" y="398" fill="#f1f5f9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14" font-weight="650">Pushed code updates to feat/xpu-inc-linear-kernel-migration</text>
+<text x="96" y="418" fill="#9aa8b8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="400">sayaklearner-prog/vllm</text>
+<text x="880" y="407" text-anchor="end" fill="#9aa8b8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11">23 Dec 2026 · 01:46 AM IST</text>
 <circle cx="67" cy="466" r="16" fill="#ee9867" fill-opacity="0.16"/>
 <text x="67" y="471" text-anchor="middle" fill="#ee9867" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="17" font-weight="700">✎</text>
-<text x="96" y="463" fill="#f1f5f9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14" font-weight="650">Commented on issue #3022</text>
-<text x="96" y="483" fill="#9aa8b8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="400">cvxpy/cvxpy</text>
-<text x="880" y="472" text-anchor="end" fill="#9aa8b8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11">19 Dec 2026 · 01:05 AM IST</text>
+<text x="96" y="463" fill="#f1f5f9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14" font-weight="650">Commented on issue #30867</text>
+<text x="96" y="483" fill="#9aa8b8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="400">google-gemini/gemini-cli</text>
+<text x="880" y="472" text-anchor="end" fill="#9aa8b8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11">19 Dec 2026 · 01:06 AM IST</text>
 <rect x="38" y="502" width="852" height="58" rx="10" fill="#151d29"/>
 <circle cx="67" cy="531" r="16" fill="#ee9867" fill-opacity="0.16"/>
 <text x="67" y="536" text-anchor="middle" fill="#ee9867" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="17" font-weight="700">✎</text>
-<text x="96" y="528" fill="#f1f5f9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14" font-weight="650">Commented on issue #30866</text>
-<text x="96" y="548" fill="#9aa8b8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="400">google-gemini/gemini-cli</text>
-<text x="880" y="537" text-anchor="end" fill="#9aa8b8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11">19 Dec 2026 · 01:00 AM IST</text>
+<text x="96" y="528" fill="#f1f5f9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14" font-weight="650">Commented on issue #3022</text>
+<text x="96" y="548" fill="#9aa8b8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="400">cvxpy/cvxpy</text>
+<text x="880" y="537" text-anchor="end" fill="#9aa8b8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11">19 Dec 2026 · 01:05 AM IST</text>
 <circle cx="67" cy="596" r="16" fill="#ee9867" fill-opacity="0.16"/>
 <text x="67" y="601" text-anchor="middle" fill="#ee9867" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="17" font-weight="700">✎</text>
-<text x="96" y="593" fill="#f1f5f9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14" font-weight="650">Commented on issue #30808</text>
+<text x="96" y="593" fill="#f1f5f9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14" font-weight="650">Commented on issue #30866</text>
 <text x="96" y="613" fill="#9aa8b8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="400">google-gemini/gemini-cli</text>
-<text x="880" y="602" text-anchor="end" fill="#9aa8b8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11">19 Dec 2026 · 12:59 AM IST</text>
+<text x="880" y="602" text-anchor="end" fill="#9aa8b8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11">19 Dec 2026 · 01:00 AM IST</text>
 <rect x="38" y="632" width="852" height="58" rx="10" fill="#151d29"/>
-<circle cx="67" cy="661" r="16" fill="#63a8ff" fill-opacity="0.16"/>
-<text x="67" y="666" text-anchor="middle" fill="#63a8ff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="17" font-weight="700">+</text>
-<text x="96" y="658" fill="#f1f5f9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14" font-weight="650">Created branch typecheck-pyright-general-type-issues</text>
-<text x="96" y="678" fill="#9aa8b8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="400">sayaklearner-prog/cvxpy</text>
-<text x="880" y="667" text-anchor="end" fill="#9aa8b8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11">16 Dec 2026 · 09:23 PM IST</text>
-<circle cx="67" cy="726" r="16" fill="#ee9867" fill-opacity="0.16"/>
-<text x="67" y="731" text-anchor="middle" fill="#ee9867" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="17" font-weight="700">✎</text>
-<text x="96" y="723" fill="#f1f5f9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14" font-weight="650">Commented on pull request #30866</text>
-<text x="96" y="743" fill="#9aa8b8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="400">google-gemini/gemini-cli</text>
-<text x="880" y="732" text-anchor="end" fill="#9aa8b8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11">16 Dec 2026 · 08:52 PM IST</text>
+<circle cx="67" cy="661" r="16" fill="#ee9867" fill-opacity="0.16"/>
+<text x="67" y="666" text-anchor="middle" fill="#ee9867" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="17" font-weight="700">✎</text>
+<text x="96" y="658" fill="#f1f5f9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14" font-weight="650">Commented on issue #30808</text>
+<text x="96" y="678" fill="#9aa8b8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="400">google-gemini/gemini-cli</text>
+<text x="880" y="667" text-anchor="end" fill="#9aa8b8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11">19 Dec 2026 · 12:59 AM IST</text>
+<circle cx="67" cy="726" r="16" fill="#63a8ff" fill-opacity="0.16"/>
+<text x="67" y="731" text-anchor="middle" fill="#63a8ff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="17" font-weight="700">+</text>
+<text x="96" y="723" fill="#f1f5f9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14" font-weight="650">Created branch typecheck-pyright-general-type-issues</text>
+<text x="96" y="743" fill="#9aa8b8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="400">sayaklearner-prog/cvxpy</text>
+<text x="880" y="732" text-anchor="end" fill="#9aa8b8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11">16 Dec 2026 · 09:23 PM IST</text>
 <rect x="38" y="762" width="852" height="58" rx="10" fill="#151d29"/>
-<circle cx="67" cy="791" r="16" fill="#63a8ff" fill-opacity="0.16"/>
-<text x="67" y="796" text-anchor="middle" fill="#63a8ff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="17" font-weight="700">+</text>
-<text x="96" y="788" fill="#f1f5f9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14" font-weight="650">Created branch feat-pdlp-qp-support-2868</text>
-<text x="96" y="808" fill="#9aa8b8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="400">sayaklearner-prog/cvxpy</text>
-<text x="880" y="797" text-anchor="end" fill="#9aa8b8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11">16 Dec 2026 · 08:46 PM IST</text>
-<circle cx="67" cy="856" r="16" fill="#ee9867" fill-opacity="0.16"/>
-<text x="67" y="861" text-anchor="middle" fill="#ee9867" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="17" font-weight="700">✎</text>
-<text x="96" y="853" fill="#f1f5f9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14" font-weight="650">Commented on issue #2107</text>
-<text x="96" y="873" fill="#9aa8b8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="400">cvxpy/cvxpy</text>
-<text x="880" y="862" text-anchor="end" fill="#9aa8b8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11">16 Dec 2026 · 09:25 PM IST</text>
+<circle cx="67" cy="791" r="16" fill="#ee9867" fill-opacity="0.16"/>
+<text x="67" y="796" text-anchor="middle" fill="#ee9867" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="17" font-weight="700">✎</text>
+<text x="96" y="788" fill="#f1f5f9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14" font-weight="650">Commented on pull request #30866</text>
+<text x="96" y="808" fill="#9aa8b8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="400">google-gemini/gemini-cli</text>
+<text x="880" y="797" text-anchor="end" fill="#9aa8b8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11">16 Dec 2026 · 08:52 PM IST</text>
+<circle cx="67" cy="856" r="16" fill="#63a8ff" fill-opacity="0.16"/>
+<text x="67" y="861" text-anchor="middle" fill="#63a8ff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="17" font-weight="700">+</text>
+<text x="96" y="853" fill="#f1f5f9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14" font-weight="650">Created branch feat-pdlp-qp-support-2868</text>
+<text x="96" y="873" fill="#9aa8b8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="400">sayaklearner-prog/cvxpy</text>
+<text x="880" y="862" text-anchor="end" fill="#9aa8b8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11">16 Dec 2026 · 08:46 PM IST</text>
 <rect x="924" y="446" width="492" height="500" rx="18" fill="#111722" stroke="#263142"/>
 <text x="946" y="488" fill="#f1f5f9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="17" font-weight="700">ACTIVITY TIMELINE</text>
 <text x="946" y="512" fill="#9aa8b8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="400">Public events by week · last six weeks</text>
 <line x1="982" y1="572.0" x2="1364" y2="572.0" stroke="#283344" stroke-dasharray="4 6"/>
-<text x="970" y="576.0" text-anchor="end" fill="#9aa8b8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10">30</text>
+<text x="970" y="576.0" text-anchor="end" fill="#9aa8b8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10">27</text>
 <line x1="982" y1="636.5" x2="1364" y2="636.5" stroke="#283344" stroke-dasharray="4 6"/>
-<text x="970" y="640.5" text-anchor="end" fill="#9aa8b8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10">22</text>
+<text x="970" y="640.5" text-anchor="end" fill="#9aa8b8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10">20</text>
 <line x1="982" y1="701.0" x2="1364" y2="701.0" stroke="#283344" stroke-dasharray="4 6"/>
-<text x="970" y="705.0" text-anchor="end" fill="#9aa8b8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10">15</text>
+<text x="970" y="705.0" text-anchor="end" fill="#9aa8b8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10">14</text>
 <line x1="982" y1="765.5" x2="1364" y2="765.5" stroke="#283344" stroke-dasharray="4 6"/>
-<text x="970" y="769.5" text-anchor="end" fill="#9aa8b8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10">8</text>
+<text x="970" y="769.5" text-anchor="end" fill="#9aa8b8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10">7</text>
 <line x1="982" y1="830.0" x2="1364" y2="830.0" stroke="#283344" stroke-dasharray="4 6"/>
 <text x="970" y="834.0" text-anchor="end" fill="#9aa8b8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10">0</text>
 <text x="982.0" y="855" text-anchor="middle" fill="#9aa8b8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10">16 Nov</text>
@@ -106,26 +106,26 @@
 <text x="1211.2" y="855" text-anchor="middle" fill="#9aa8b8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10">07 Dec</text>
 <text x="1287.6" y="855" text-anchor="middle" fill="#9aa8b8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10">14 Dec</text>
 <text x="1364.0" y="855" text-anchor="middle" fill="#9aa8b8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10">21 Dec</text>
-<polyline points="982.0,830.0 1058.4,606.4 1134.8,726.8 1211.2,830.0 1287.6,744.0 1364.0,830.0" fill="none" stroke="#9885ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="982.0,830.0 1058.4,686.7 1134.8,715.3 1211.2,830.0 1287.6,734.4 1364.0,830.0" fill="none" stroke="#9885ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
 <circle cx="982.0" cy="830.0" r="4.5" fill="#9885ff" stroke="#111722" stroke-width="2"/>
-<circle cx="1058.4" cy="606.4" r="4.5" fill="#9885ff" stroke="#111722" stroke-width="2"/>
-<circle cx="1134.8" cy="726.8" r="4.5" fill="#9885ff" stroke="#111722" stroke-width="2"/>
+<circle cx="1058.4" cy="686.7" r="4.5" fill="#9885ff" stroke="#111722" stroke-width="2"/>
+<circle cx="1134.8" cy="715.3" r="4.5" fill="#9885ff" stroke="#111722" stroke-width="2"/>
 <circle cx="1211.2" cy="830.0" r="4.5" fill="#9885ff" stroke="#111722" stroke-width="2"/>
-<circle cx="1287.6" cy="744.0" r="4.5" fill="#9885ff" stroke="#111722" stroke-width="2"/>
+<circle cx="1287.6" cy="734.4" r="4.5" fill="#9885ff" stroke="#111722" stroke-width="2"/>
 <circle cx="1364.0" cy="830.0" r="4.5" fill="#9885ff" stroke="#111722" stroke-width="2"/>
-<polyline points="982.0,821.4 1058.4,589.2 1134.8,666.6 1211.2,821.4 1287.6,830.0 1364.0,830.0" fill="none" stroke="#2ac49a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="982.0" cy="821.4" r="4.5" fill="#2ac49a" stroke="#111722" stroke-width="2"/>
-<circle cx="1058.4" cy="589.2" r="4.5" fill="#2ac49a" stroke="#111722" stroke-width="2"/>
-<circle cx="1134.8" cy="666.6" r="4.5" fill="#2ac49a" stroke="#111722" stroke-width="2"/>
-<circle cx="1211.2" cy="821.4" r="4.5" fill="#2ac49a" stroke="#111722" stroke-width="2"/>
+<polyline points="982.0,820.4 1058.4,581.6 1134.8,648.4 1211.2,820.4 1287.6,830.0 1364.0,820.4" fill="none" stroke="#2ac49a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="982.0" cy="820.4" r="4.5" fill="#2ac49a" stroke="#111722" stroke-width="2"/>
+<circle cx="1058.4" cy="581.6" r="4.5" fill="#2ac49a" stroke="#111722" stroke-width="2"/>
+<circle cx="1134.8" cy="648.4" r="4.5" fill="#2ac49a" stroke="#111722" stroke-width="2"/>
+<circle cx="1211.2" cy="820.4" r="4.5" fill="#2ac49a" stroke="#111722" stroke-width="2"/>
 <circle cx="1287.6" cy="830.0" r="4.5" fill="#2ac49a" stroke="#111722" stroke-width="2"/>
-<circle cx="1364.0" cy="830.0" r="4.5" fill="#2ac49a" stroke="#111722" stroke-width="2"/>
-<polyline points="982.0,830.0 1058.4,580.6 1134.8,830.0 1211.2,812.8 1287.6,709.6 1364.0,830.0" fill="none" stroke="#e7bd69" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="1364.0" cy="820.4" r="4.5" fill="#2ac49a" stroke="#111722" stroke-width="2"/>
+<polyline points="982.0,830.0 1058.4,658.0 1134.8,830.0 1211.2,810.9 1287.6,696.2 1364.0,830.0" fill="none" stroke="#e7bd69" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
 <circle cx="982.0" cy="830.0" r="4.5" fill="#e7bd69" stroke="#111722" stroke-width="2"/>
-<circle cx="1058.4" cy="580.6" r="4.5" fill="#e7bd69" stroke="#111722" stroke-width="2"/>
+<circle cx="1058.4" cy="658.0" r="4.5" fill="#e7bd69" stroke="#111722" stroke-width="2"/>
 <circle cx="1134.8" cy="830.0" r="4.5" fill="#e7bd69" stroke="#111722" stroke-width="2"/>
-<circle cx="1211.2" cy="812.8" r="4.5" fill="#e7bd69" stroke="#111722" stroke-width="2"/>
-<circle cx="1287.6" cy="709.6" r="4.5" fill="#e7bd69" stroke="#111722" stroke-width="2"/>
+<circle cx="1211.2" cy="810.9" r="4.5" fill="#e7bd69" stroke="#111722" stroke-width="2"/>
+<circle cx="1287.6" cy="696.2" r="4.5" fill="#e7bd69" stroke="#111722" stroke-width="2"/>
 <circle cx="1364.0" cy="830.0" r="4.5" fill="#e7bd69" stroke="#111722" stroke-width="2"/>
 <circle cx="950" cy="890" r="5" fill="#9885ff"/>
 <text x="962" y="894" fill="#9aa8b8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10" font-weight="500">Pull requests</text>
